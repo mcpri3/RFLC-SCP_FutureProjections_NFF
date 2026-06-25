@@ -1,0 +1,20 @@
+#!/bin/bash -x
+
+## define OAR options
+#OAR -n ClusBaRu_InsOmni
+#OAR --project natcon
+#OAR -l cpu=1/nodes=1,walltime=00:30:00
+#OAR -O log.ClusBaRu_OmniRun.%jobid%.stdout 
+#OAR -E log.ClusBaRu_OmniRun.%jobid%.stderr 
+
+## define some bash options : exit the script as soon as a function return an error
+set -e
+## load ciment environment and required modules
+source /applis/site/guix-start.sh
+
+## run the julia script with arguments 
+julia ./ClusterBatchRun_JuliaScript_InstallOmniscape.jl
+## quit the script
+exit $?
+
+## oarsub -S ./ClusterBatchRun_InstallOmniscape.oar

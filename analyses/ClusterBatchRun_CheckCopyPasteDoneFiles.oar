@@ -1,0 +1,18 @@
+#!/bin/bash -x
+
+## define OAR options
+#OAR -n ClusBaRu_CopyFiles
+#OAR --project natcon
+#OAR -l gpu=1/nodes=1,walltime=48:00:00
+
+## define some bash options : exit the script as soon as a function return an error
+set -e
+## load ciment environment and required modules
+source /applis/site/guix-start.sh
+
+## run the julia script with arguments 
+R CMD BATCH ClusterBatchRun_Rcode_CheckCopyPasteDoneFiles.R /dev/stdout 
+## quit the script
+exit $?
+
+## oarsub -S ./ClusterBatchRun_Rcode_CheckCopyPasteDoneFiles.oar 

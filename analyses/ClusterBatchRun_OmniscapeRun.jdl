@@ -1,0 +1,21 @@
+{
+"name" : "ClusBaRu_OmniRun",
+"project" : "teembio",
+"resources" : "nodes=1/cpu=2",
+"param_file" : "/bettik/primam/RFLC-SCP_FutureProjections_NFF/data/derived-data/BatchRun/list-of-params-for-batchrun-step1.txt",
+"exec_file" : "/bettik/primam/RFLC-SCP_FutureProjections_NFF/analyses/ClusterBatchRun_OmniscapeRun.sh", 
+"exec_directory" : "/bettik/primam/RFLC-SCP_FutureProjections_NFF/analyses/",
+"test_mode" : "false",
+"prologue" : [
+"set -e" ],
+"clusters" : { "kraken-cpu": {
+"walltime" : "48:00:00", "type" : "best-effort", "max_jobs" : "50"
+}, 
+"dahu": {
+"walltime" : "48:00:00", "type" : "best-effort", "max_jobs" : "50"
+},
+"bigfoot": {
+	"walltime" : "48:00:00", "type" : "best-effort", "max_jobs" : "50"
+}  
+}
+}

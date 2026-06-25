@@ -16,3 +16,20 @@ License: GPL (>= 2)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.2.3
+Imports: 
+    CoordinateCleaner,
+    countrycode,
+    data.table,
+    devtools,
+    dplyr,
+    ggplot2,
+    here,
+    progress,
+    R.utils,
+    raster,
+    rgbif,
+    sf,
+    stats,
+    stringr,
+    terra,
+    tidyverse

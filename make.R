@@ -18,7 +18,9 @@ devtools::install_deps(upgrade = "never")
 ## Load Project Addins (R Functions and Packages) ----
 
 devtools::load_all(here::here())
-
+library(foreach)
+library(doParallel)
+library(future.apply)
 
 ## Global Variables ----
 

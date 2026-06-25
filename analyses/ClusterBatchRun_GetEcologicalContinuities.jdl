@@ -1,0 +1,21 @@
+{
+"name" : "ClusBaRu_GetEC",
+"project" : "teembio",
+"resources" : "nodes=1/cpu=2",
+"param_file" : "/bettik/primam/RFLC-SCP_FutureProjections_NFF/data/derived-data/BatchRun/list-of-params-for-batchrun-step1-missing.txt",
+"exec_file" : "/bettik/primam/RFLC-SCP_FutureProjections_NFF/analyses/ClusterBatchRun_GetEcologicalContinuities.sh", 
+"exec_directory" : "/bettik/primam/RFLC-SCP_FutureProjections_NFF/analyses/",
+"test_mode" : "false",
+"prologue" : [
+"set -e" ],
+"clusters" : { "kraken-cpu": {
+"walltime" : "01:00:00", "type" : "best-effort", "max_jobs" : "50"
+}, 
+"dahu": {
+"walltime" : "01:00:00", "type" : "best-effort", "max_jobs" : "50"
+},
+"bigfoot": {
+	"walltime" : "01:00:00", "type" : "best-effort", "max_jobs" : "50"
+}  
+}
+}
